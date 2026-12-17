@@ -1058,3 +1058,68 @@ mailProviders:
   activeDevelopment:
     text: 'Yes'
     level: 1
+
+# Purelymail
+- name: Purelymail
+  link: https://purelymail.com/
+  icon: https://purelymail.com/favicon.svg
+  discussionId: 0
+  links:
+    - { title: Privacy Policy, href: 'https://purelymail.com/privacy' }
+    - { title: Security, href: 'https://purelymail.com/docs/security' }
+    - { title: Status Page, href: 'https://news.purelymail.com/status/index.html' }
+    - { title: Blog, href: 'https://news.purelymail.com' }
+    - { title: Issue Tracker, href: 'https://github.com/Purelymail/purelymail-issues' }
+    - { title: ToS Summary, href: 'https://tosdr.org/en/service/7981' }
+  description: >
+    A US-based mail host running since 2019, which its founder sold to Add
+    Rabbit LLC in March 2025. Mail is encrypted at rest with a key derived from
+    the user's password, but there is no end-to-end encryption, and the servers
+    run on AWS in Virginia. The flat $10/year plan has no hard limit on users
+    or custom domains.
+  jurisdiction:
+    text: United States (5 Eyes)
+    level: 3
+  encryption:
+    text: At rest only, keyed to the user's password (no E2EE or PGP)
+    level: 3
+  openSource:
+    text: 'No'
+    level: 3
+  onionSite:
+    text: 'No'
+    level: 3
+  pricing:
+    text: |
+      No free plan (trial credits only). $10 / year flat,
+      with no hard limit on users, domains or storage.
+      Pay-as-you-go option from $4 / year plus usage
+    level: 2
+  customDomain:
+    text: |
+      Yes
+      (Unlimited, included in the $10/year plan)
+    level: 2
+  aliases:
+    text: |
+      Yes, via routing rules
+      Catch-all and plus-addressing supported
+    level: 2
+  webClientAccess:
+    text: Yes (IMAP, POP3, SMTP)
+    level: 1
+  securityAudit:
+    text: 'No'
+    level: 3
+  acceptsCrypto:
+    text: No (card, Apple Pay or Google Pay via Stripe)
+    level: 3
+  personalInfoRequired:
+    text: Payment details via Stripe (trial needs a phone number)
+    level: 2
+  mobileApp:
+    text: No (any IMAP client works)
+    level: 3
+  activeDevelopment:
+    text: 'Yes'
+    level: 1
