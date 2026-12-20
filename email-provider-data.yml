@@ -1123,3 +1123,66 @@ mailProviders:
   activeDevelopment:
     text: 'Yes'
     level: 1
+
+# MailAfiniti
+- name: MailAfiniti
+  link: https://mailafiniti.com/
+  icon: https://mailafiniti.com/logo-square.png
+  discussionId: 0
+  links:
+    - { title: Privacy Policy, href: 'https://mailafiniti.com/privacy-policy' }
+    - { title: Terms of Service, href: 'https://mailafiniti.com/terms-of-service' }
+    - { title: Sub-processors, href: 'https://mailafiniti.com/legal/subprocessors' }
+    - { title: Refund Policy, href: 'https://mailafiniti.com/legal/refund-policy' }
+  description: >
+    A US business email host operated by INDUS DIGITAL VENTURES LLC, a Wyoming
+    company, with mailboxes stored on servers in Germany. Mail is encrypted at
+    rest (AES-256) and in transit (TLS), but there is no end-to-end encryption
+    and the software is closed source. It is email only, for custom domains,
+    with no free plan.
+  jurisdiction:
+    text: United States (5 Eyes), data stored in Germany
+    level: 3
+  encryption:
+    text: At rest (AES-256) and TLS in transit only (no E2EE or PGP)
+    level: 3
+  openSource:
+    text: 'No'
+    level: 3
+  onionSite:
+    text: 'No'
+    level: 3
+  pricing:
+    text: |
+      No free plan (14-day trial, no card needed).
+      From $1.50 / mailbox / month (annual) or $2 monthly, 10 GB.
+      $2.25 (30 GB) and $3.75 (50 GB) annual tiers
+    level: 2
+  customDomain:
+    text: |
+      Yes
+      (Required, unlimited domains on every plan)
+    level: 2
+  aliases:
+    text: |
+      Yes, unlimited aliases
+      Catch-all and plus-addressing supported
+    level: 2
+  webClientAccess:
+    text: Yes (webmail, IMAP, POP3, SMTP)
+    level: 1
+  securityAudit:
+    text: 'No'
+    level: 3
+  acceptsCrypto:
+    text: No cryptocurrency option listed
+    level: 3
+  personalInfoRequired:
+    text: Account and billing details (name, email, phone); trial needs no card
+    level: 2
+  mobileApp:
+    text: No (any IMAP client works)
+    level: 3
+  activeDevelopment:
+    text: 'Yes'
+    level: 1
