@@ -1006,7 +1006,6 @@ mailProviders:
     - { title: Reddit, href: 'https://www.reddit.com/r/Secria/' }
     - { title: iOS App, href: 'https://apps.apple.com/us/app/secria-mail/id6756082980' }
     - { title: Android App, href: 'https://play.google.com/store/apps/details?id=com.secria.webapp' }
-    - { title: Source Code, href: 'https://github.com/Secria/secria-crypto' }
   description: >
     A US-incorporated service that also offers a VPN. Mail between Secria
     users is end-to-end encrypted, with post-quantum cryptography (hybrid
@@ -1020,10 +1019,8 @@ mailProviders:
     text: Hybrid ML-KEM-1024 + X25519 (post-quantum) for internal and stored mail
     level: 2
   openSource:
-    text: |
-      Encryption library
-      (secria-crypto, AGPL-3.0)
-    level: 2
+    text: 'No'
+    level: 3
   onionSite:
     text: 'No'
     level: 3
