@@ -1026,9 +1026,11 @@ mailProviders:
     level: 3
   pricing:
     text: |
-      Free Plan - 1 GB, 2 aliases, no custom domain.
+      Free Plan - 15 GB, 2 aliases, no custom domain.
       Mail Plus $3.25/mo (annual) or $3.99/mo,
-      with 20 GB, 15 aliases and 3 custom domains
+      with 100 GB, 15 aliases and 3 custom domains.
+      Pro (Mail + VPN) $8.25/mo (annual) or $9.99/mo,
+      with 1 TB, unlimited aliases and 10 custom domains
     level: 1
   customDomain:
     text: |
@@ -1047,8 +1049,10 @@ mailProviders:
     text: 'No'
     level: 3
   acceptsCrypto:
-    text: 'No'
-    level: 3
+    text: |
+      Yes
+      (by emailing support)
+    level: 2
   personalInfoRequired:
     text: Requires a name
     level: 2
